@@ -1,0 +1,17 @@
+{
+  "name": "KDDA \u2014 Kadoma District Darts Association",
+  "short_name": "KDDA",
+  "description": "KDDA fixtures, results, league standings and player statistics.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#111008",
+  "theme_color": "#111008",
+  "icons": [
+    {
+      "src": "/kdda-logo.png",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

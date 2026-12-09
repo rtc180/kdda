@@ -1,0 +1,10 @@
+require('dotenv').config();
+const bcrypt = require('bcryptjs'); const { pool } = require('./db');
+(async()=>{ const c=await pool.connect(); try { await c.query('BEGIN');
+ const season=await c.query("INSERT INTO seasons(name,year,active) VALUES('2026 Season',2026,true) ON CONFLICT DO NOTHING RETURNING id");
+ const clubs=['Coolcats','Strikers Darts','Rev','Hypave Bees','Ligi Stars','Flying Eagles','Raylton','Arcadia Darts','City Bulls','Scorpion Queens','Jewel Arrows','Reserve Bank of Zimbabwe','Eastern Buffaloes','University of Zimbabwe','Pfukwa','Harare Poly','Assegai Darts','Strikers Ladies'];
+ for(const name of clubs) await c.query('INSERT INTO clubs(name) VALUES($1) ON CONFLICT(name) DO NOTHING',[name]);
+ const hash=await bcrypt.hash(process.env.ADMIN_PASSWORD || 'ChangeThisPassword123!',12);
+ await c.query("INSERT INTO users(full_name,email,password_hash,role) VALUES($1,$2,$3,'admin') ON CONFLICT(email) DO NOTHING",[process.env.ADMIN_NAME||'KDDA Administrator',process.env.ADMIN_EMAIL||'admin@kadomadistrictdartsassociation.com',hash]);
+ await c.query('COMMIT'); console.log('Seed complete. Admin:',process.env.ADMIN_EMAIL||'admin@kadomadistrictdartsassociation.com');
+ }catch(e){await c.query('ROLLBACK');console.error(e);process.exitCode=1;}finally{c.release();await pool.end();}})();

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">Kadoma District Darts Association</title>
+  <circle cx="256" cy="256" r="245" fill="#a76f0a"/>
+  <circle cx="256" cy="256" r="226" fill="#a76f0a" stroke="#fff" stroke-width="8"/>
+  <circle cx="256" cy="256" r="190" fill="#fff" stroke="#fff" stroke-width="4"/>
+  <g fill="#a76f0a">
+    <path d="M256 66l44 190h-88z"/><path d="M446 256l-190 44v-88z"/><path d="M256 446l-44-190h88z"/><path d="M66 256l190-44v88z"/>
+    <path d="M390 122l-97 134-67-67z"/><path d="M390 390l-134-97 67-67z"/><path d="M122 390l97-134 67 67z"/><path d="M122 122l134 97-67 67z"/>
+  </g>
+  <circle cx="256" cy="256" r="142" fill="#fff" stroke="#a76f0a" stroke-width="12"/>
+  <g fill="#a76f0a">
+    <path d="M256 114l31 142h-62z"/><path d="M398 256l-142 31v-62z"/><path d="M256 398l-31-142h62z"/><path d="M114 256l142-31v62z"/>
+  </g>
+  <circle cx="256" cy="256" r="112" fill="#fff" stroke="#a76f0a" stroke-width="8"/>
+  <circle cx="256" cy="256" r="72" fill="#a76f0a"/>
+  <circle cx="256" cy="256" r="42" fill="#fff"/>
+  <circle cx="256" cy="256" r="18" fill="#a76f0a"/>
+  <path d="M256 256l94-94" fill="none" stroke="#fff" stroke-width="18" stroke-linecap="round"/>
+  <path d="M350 162l68-68-15 82z" fill="#fff" stroke="#a76f0a" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M329 183l71-71" fill="none" stroke="#a76f0a" stroke-width="8"/>
+  <text x="256" y="58" fill="#fff" font-family="Arial,sans-serif" font-size="30" font-weight="700" text-anchor="middle" letter-spacing="5">KADOMA DISTRICT</text>
+  <text x="256" y="462" fill="#fff" font-family="Arial,sans-serif" font-size="28" font-weight="700" text-anchor="middle" letter-spacing="5">DARTS ASSOCIATION</text>
+</svg>
